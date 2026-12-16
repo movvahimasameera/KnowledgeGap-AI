@@ -1,0 +1,124 @@
+{
+    "project_name": "KnowledgeGap AI",
+    "development_testing": {
+        "total_test_cases": 6,
+        "mae": 0.17,
+        "rmse": 0.41,
+        "exact_score_agreement": 83.33,
+        "within_one_mark_agreement": 100.0,
+        "test_results": [
+            {
+                "test_id": 1,
+                "topic": "Python",
+                "reference_score": 10,
+                "predicted_score": 10,
+                "absolute_error": 0,
+                "feedback": "Your answer correctly identifies the fundamental difference between lists and tuples\u2014mutability versus immutability. This fully addresses the question. Well done!"
+            },
+            {
+                "test_id": 2,
+                "topic": "Machine Learning",
+                "reference_score": 0,
+                "predicted_score": 0,
+                "absolute_error": 0,
+                "feedback": "Your answer states that supervised learning works without labelled data, which is incorrect. In supervised learning, the presence of labelled examples is essential; the model learns the relationship between inputs and their known outputs. Review the definition of supervised learning and note that it is used for tasks like classification and regression where labeled data is available."
+            },
+            {
+                "test_id": 3,
+                "topic": "Deep Learning",
+                "reference_score": 5,
+                "predicted_score": 4,
+                "absolute_error": 1,
+                "feedback": "You correctly identified ReLU as an activation function that zeroes out negative inputs and leaves positive inputs unchanged. However, the question asked for the explicit formula and the broader purpose of using ReLU in neural networks. Including the formula f(x)=max(0,x) and mentioning that ReLU adds non\u2011linearity and helps avoid vanishing gradients would complete the answer."
+            },
+            {
+                "test_id": 4,
+                "topic": "SQL",
+                "reference_score": 0,
+                "predicted_score": 0,
+                "absolute_error": 0,
+                "feedback": "Your answer was empty, so no points were earned. To answer this question, you need to explain that WHERE applies to rows before grouping, while HAVING applies to groups after grouping and can use aggregate functions."
+            },
+            {
+                "test_id": 5,
+                "topic": "Natural Language Processing",
+                "reference_score": 10,
+                "predicted_score": 10,
+                "absolute_error": 0,
+                "feedback": "Great job! Your definition is concise and correct. You captured the essential idea of tokenization. To deepen your understanding, you might later explore the different granularities of tokens (words vs. sub\u2011words) and why tokenization choices matter for downstream tasks."
+            },
+            {
+                "test_id": 6,
+                "topic": "Generative AI",
+                "reference_score": 5,
+                "predicted_score": 5,
+                "absolute_error": 0,
+                "feedback": "You correctly identified that an LLM is a large language model trained on text data. However, the statement that it always generates factually correct information is inaccurate. LLMs can produce incorrect or fabricated content, so their outputs need to be checked for accuracy."
+            }
+        ]
+    },
+    "unseen_testing": {
+        "total_test_cases": 6,
+        "mae": 0.0,
+        "rmse": 0.0,
+        "exact_score_agreement": 100.0,
+        "within_one_mark_agreement": 100.0,
+        "test_results": [
+            {
+                "test_id": 1,
+                "topic": "Python",
+                "reference_score": 10,
+                "predicted_score": 10,
+                "absolute_error": 0,
+                "feedback": "Great concise definition! You correctly captured that a generator yields values lazily, one at a time. This demonstrates a solid understanding of the core concept."
+            },
+            {
+                "test_id": 2,
+                "topic": "Machine Learning",
+                "reference_score": 0,
+                "predicted_score": 0,
+                "absolute_error": 0,
+                "feedback": "Your answer does not address the purpose of feature scaling; it incorrectly states that scaling removes duplicate rows. Feature scaling is about adjusting the numeric range of features, not about data deduplication. Review the role of scaling in preparing data for algorithms that are sensitive to feature magnitude."
+            },
+            {
+                "test_id": 3,
+                "topic": "SQL",
+                "reference_score": 5,
+                "predicted_score": 5,
+                "absolute_error": 0,
+                "feedback": "You correctly described what an INNER JOIN does. However, the answer does not address LEFT JOIN at all. To fully answer the question, include that a LEFT JOIN returns every row from the left table and any matching rows from the right table, using NULLs for right\u2011table columns when no match exists."
+            },
+            {
+                "test_id": 4,
+                "topic": "Deep Learning",
+                "reference_score": 10,
+                "predicted_score": 10,
+                "absolute_error": 0,
+                "feedback": "Your definition captures the core idea of backpropagation: computing loss gradients using the chain rule. This is a complete and accurate answer for a beginner\u2011level question."
+            },
+            {
+                "test_id": 5,
+                "topic": "Generative AI",
+                "reference_score": 0,
+                "predicted_score": 0,
+                "absolute_error": 0,
+                "feedback": "Your response does not address the question about hallucination in LLMs. To earn marks, you need to define hallucination and explain that it is the generation of inaccurate or made\u2011up information by the model."
+            },
+            {
+                "test_id": 6,
+                "topic": "Statistics",
+                "reference_score": 10,
+                "predicted_score": 10,
+                "absolute_error": 0,
+                "feedback": "Excellent work! You correctly defined both the mean and the median and explained how the median is determined for even\u2011sized data sets. This fully answers the question. As a next step, you might explore how the mean is affected by extreme values whereas the median is more robust."
+            }
+        ]
+    },
+    "limitations": [
+        "Limited number of test cases",
+        "Reference scores are provisional",
+        "LLM scoring may vary between executions",
+        "Technical feedback may contain inaccuracies",
+        "Independent expert evaluation is required"
+    ]
+}
